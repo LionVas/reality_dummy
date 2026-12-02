@@ -1,0 +1,15 @@
+http:
+  routers:
+    nature:
+      rule: 'Host({{ env "SITE_DOMAIN" | quote }})'
+      entryPoints:
+        - websecure
+      service: nature
+      tls:
+        certResolver: letsencrypt
+
+  services:
+    nature:
+      loadBalancer:
+        servers:
+          - url: http://site:80

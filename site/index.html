@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Фотогалерея природы: горы в облаках, солнечный лес и скалистый берег.">
+  <meta name="theme-color" content="#101c17">
+  <title>Дикая природа — фотогалерея</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <picture class="hero-photo" aria-hidden="true">
+        <source media="(max-width: 720px)" srcset="images/lake-small.webp">
+        <img src="images/lake.webp" alt="" width="1920" height="1152" fetchpriority="high">
+      </picture>
+
+      <header class="topbar wrap">
+        <a class="wordmark" href="#top">Дикая природа</a>
+        <nav aria-label="По странице">
+          <a href="#gallery">Фотогалерея</a>
+        </nav>
+      </header>
+
+      <div class="hero-content wrap">
+        <h1 id="page-title">Природа<br><em>в деталях</em></h1>
+        <p>Горные вершины, лесные кроны<br class="wide-only"> и берег открытого океана.</p>
+        <a class="button" href="#gallery">Смотреть фото</a>
+      </div>
+
+      <div class="hero-note wrap">Морское Око, Польша</div>
+    </section>
+
+    <section class="gallery wrap" id="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Три пейзажа</h2>
+      <div class="gallery-grid">
+        <figure>
+          <img src="images/mountains.webp" alt="Каменистые вершины, окутанные облаками, над хвойным лесом" width="900" height="1080" loading="lazy" decoding="async">
+          <figcaption>Горы в облаках</figcaption>
+        </figure>
+        <figure>
+          <img src="images/forest.webp" alt="Солнечный свет пробивается сквозь зелёные кроны деревьев" width="900" height="1080" loading="lazy" decoding="async">
+          <figcaption>Под кронами леса</figcaption>
+        </figure>
+        <figure>
+          <img src="images/coast.webp" alt="Бирюзовые волны разбиваются о скалистый берег" width="900" height="1080" loading="lazy" decoding="async">
+          <figcaption>У самого океана</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>Дикая природа</span>
+    <a href="#top">К началу</a>
+  </footer>
+</body>
+</html>
